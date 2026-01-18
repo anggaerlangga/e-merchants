@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-EmerchantsApplication<emerchants>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.increament.emerchants.EmerchantsApplication",
+            "projectName": "emerchants",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
